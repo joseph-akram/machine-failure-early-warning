@@ -22,12 +22,14 @@ End to end, explainable, and deployable Machine Learning system for predicting i
   3. `overstrain_proxy = torque_nm * tool_wear_min` (mechanical overstrain)
 - Validated performance with vs. without engineered features (`outputs/reports/feature_engineering_comparison.csv`).
 
+
 ## 3. Modeling, Evaluation, Calibration & XAI
 - Compared 3 distinct algorithm families via 5-Fold Stratified CV: **Logistic Regression** (Linear), **Random Forest** (Bagging), and **XGBoost** (Gradient Boosting) — Default Baseline vs. RandomizedSearchCV Tuned with runtime and complexity tracking (`outputs/reports/model_comparison.csv`).
 - Handled class imbalance inside training folds only (`class_weight` / `scale_pos_weight`).
 - Checked probability reliability via Platt calibration (`CalibratedClassifierCV`), Brier Score, ECE, and Calibration Curves (`06_evaluation_and_calibration.png`).
 - Evaluated once on an untouched 20% stratified test split and logged all False Negatives / False Positives (`outputs/reports/error_analysis_cases.csv`).
 - Applied **SHAP** for global importance and local per-machine explanations (`07_shap_*.png`), plus auto-generated full written workflow summary (`outputs/reports/project_summary_report.md`).
+
 
 ## 4. Reproducible Local Launch Instructions (VS Code)
 1. Place your downloaded CSV file (`ai4i2020.csv` or any `.csv` name) inside the `data/` folder.
