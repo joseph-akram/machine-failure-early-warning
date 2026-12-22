@@ -1,0 +1,33 @@
+name: ML & App CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install core dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy pandas scikit-learn joblib
+
+      - name: Check project artifacts and syntax
+        run: |
+          test -f app.py
+          test -f train_pipeline.py
+          test -f models/model_bundle.joblib
+          python -m py_compile app.py train_pipeline.py src/features.py
+          python -c "import src.features; print('Features module OK')"
