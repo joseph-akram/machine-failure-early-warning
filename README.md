@@ -1,5 +1,7 @@
 # Machine Failure Early Warning System (Project 26)
 
+
+[![ML & App CI](https://github.com/joseph-akram/machine-failure-early-warning/actions/workflows/ci.yml/badge.svg)](https://github.com/joseph-akram/machine-failure-early-warning/actions/workflows/ci.yml)
 End-to-end, explainable, and deployable Machine Learning system for predicting imminent industrial milling machine failures from sensor telemetry.
 
 ## 1. Problem Definition & Dataset Provenance
