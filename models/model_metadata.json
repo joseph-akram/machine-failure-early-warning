@@ -1,0 +1,75 @@
+{
+  "project": "Machine Failure Early Warning",
+  "dataset": "ai4i2020.csv (UCI AI4I 2020, Synthetic, CC BY 4.0)",
+  "champion": "RandomForest",
+  "best_params": {
+    "clf__n_estimators": "250",
+    "clf__min_samples_split": "2",
+    "clf__min_samples_leaf": "2",
+    "clf__max_depth": "6",
+    "clf__class_weight": "{0: 1, 1: 8}"
+  },
+  "metrics": {
+    "accuracy": 0.9925,
+    "precision": 0.9206,
+    "recall": 0.8529,
+    "f1": 0.8855,
+    "roc_auc": 0.9735,
+    "pr_auc": 0.8878,
+    "brier_raw": 0.01221,
+    "brier_final": 0.00722,
+    "ece": 0.00373,
+    "threshold": 0.35,
+    "calibrated": true
+  },
+  "error_summary": {
+    "fn": 10,
+    "fp": 5,
+    "fn_modes": {
+      "TWF": 8,
+      "HDF": 0,
+      "PWF": 0,
+      "OSF": 0,
+      "RNF": 0
+    }
+  },
+  "eda_insights": [
+    "Class imbalance: 3.39% failures (339 rows); track Recall, F1, PR-AUC, ROC-AUC.",
+    "Failures exhibit higher torque (50.2 vs 39.6 Nm) and tool wear (143.8 vs 106.7 min).",
+    "Strong correlation in temperature pair (r=0.88) and speed/torque (r=-0.88); justifies temp_diff_k, power_w, and overstrain_proxy.",
+    "Type L shows higher failure rate (3.92%) than Type H (2.09%); smallest tier Type H still has 1003 records.",
+    "Extreme torque and speed outliers exhibit elevated failure rates and were retained as failure signal."
+  ],
+  "bounds": {
+    "air_temp_k": [
+      250.0,
+      350.0,
+      295.0,
+      305.0
+    ],
+    "process_temp_k": [
+      250.0,
+      380.0,
+      305.0,
+      315.0
+    ],
+    "rotational_speed_rpm": [
+      1.0,
+      10000.0,
+      1168.0,
+      2886.0
+    ],
+    "torque_nm": [
+      0.1,
+      200.0,
+      3.8,
+      76.6
+    ],
+    "tool_wear_min": [
+      0.0,
+      500.0,
+      0.0,
+      253.0
+    ]
+  }
+}

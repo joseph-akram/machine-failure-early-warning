@@ -1,0 +1,6 @@
+feature,iqr,iqr_pct,z_gt3,fail_pct_in_iqr,decision
+air_temp_k,0,0.0,0,0.0,KEEP
+process_temp_k,0,0.0,0,0.0,KEEP
+rotational_speed_rpm,418,4.18,164,8.37,KEEP
+torque_nm,69,0.69,25,89.86,KEEP
+tool_wear_min,0,0.0,0,0.0,KEEP

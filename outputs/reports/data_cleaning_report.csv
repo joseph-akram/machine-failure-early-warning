@@ -1,0 +1,8 @@
+check,before,after,action
+Rows,10000,10000,Removed exact duplicates and physically impossible rows if any
+Columns,14,7,"Dropped IDs ['udi', 'product_id'] and leakage ['twf', 'hdf', 'pwf', 'osf', 'rnf']"
+Missing,0,0,Median/mode imputers kept inside pipeline
+Duplicates,0,0,Product ID dupes: 0
+Physical Errors,0,0,"Verified process_temp >= air_temp, rpm > 0, torque > 0, wear >= 0"
+Label Audit,RNF:18/NoMode:9,Kept,Preserved official UCI target
+IQR Outliers,487,Kept,Elevated failure rate signal

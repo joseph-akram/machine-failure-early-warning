@@ -1,0 +1,15 @@
+column,dtype,nunique,missing
+udi,int64,10000,0
+product_id,object,10000,0
+type,object,3,0
+air_temp_k,float64,93,0
+process_temp_k,float64,82,0
+rotational_speed_rpm,int64,941,0
+torque_nm,float64,577,0
+tool_wear_min,int64,246,0
+machine_failure,int64,2,0
+twf,int64,2,0
+hdf,int64,2,0
+pwf,int64,2,0
+osf,int64,2,0
+rnf,int64,2,0

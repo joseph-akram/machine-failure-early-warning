@@ -1,0 +1,5 @@
+,air_temp_k,air_temp_k,air_temp_k,process_temp_k,process_temp_k,process_temp_k,rotational_speed_rpm,rotational_speed_rpm,rotational_speed_rpm,torque_nm,torque_nm,torque_nm,tool_wear_min,tool_wear_min,tool_wear_min,temp_diff_k,temp_diff_k,temp_diff_k,power_w,power_w,power_w,overstrain_proxy,overstrain_proxy,overstrain_proxy
+,mean,median,std,mean,median,std,mean,median,std,mean,median,std,mean,median,std,mean,median,std,mean,median,std,mean,median,std
+machine_failure,,,,,,,,,,,,,,,,,,,,,,,,
+0,299.97,300.0,1.99,310.0,310.0,1.49,1540.26,1507.0,167.39,39.63,39.9,9.47,106.69,107.0,62.95,10.02,9.8,0.99,6244.55,6243.05,1011.39,4213.84,3952.8,2709.74
+1,300.89,301.6,2.07,310.29,310.4,1.36,1496.49,1365.0,384.94,50.17,53.7,16.37,143.78,165.0,72.76,9.4,9.3,1.16,7282.82,7611.43,1851.14,7187.94,7681.8,4234.04

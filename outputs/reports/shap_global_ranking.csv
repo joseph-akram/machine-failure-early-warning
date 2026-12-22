@@ -1,0 +1,12 @@
+feature,mean_abs_shap
+rotational_speed_rpm,0.059
+tool_wear_min,0.0394
+temp_diff_k,0.0362
+overstrain_proxy,0.0357
+power_w,0.0348
+torque_nm,0.0341
+air_temp_k,0.0188
+process_temp_k,0.0062
+type_L,0.0037
+type_M,0.0019
+type_H,0.0003

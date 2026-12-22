@@ -1,0 +1,8 @@
+feature,action,justification
+"udi, product_id",Removed,Arbitrary record identifiers
+"twf, hdf, pwf, osf, rnf",Removed,Post-failure leakage columns
+temp_diff_k,Created,process_temp_k - air_temp_k (heat dissipation driver)
+power_w,Created,torque_nm * angular_speed (power failure driver)
+overstrain_proxy,Created,torque_nm * tool_wear_min (overstrain driver)
+type,Encoded,One-Hot Encoding fitted on training fold only
+Numeric features,Scaled,Median Imputer + StandardScaler fitted on training fold only

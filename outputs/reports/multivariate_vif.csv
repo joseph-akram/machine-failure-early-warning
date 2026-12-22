@@ -1,0 +1,6 @@
+feature,VIF
+air_temp_k,4.3
+process_temp_k,4.3
+rotational_speed_rpm,4.27
+torque_nm,4.27
+tool_wear_min,1.0

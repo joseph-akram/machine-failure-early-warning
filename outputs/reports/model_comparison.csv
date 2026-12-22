@@ -1,0 +1,7 @@
+model,stage,acc,prec,rec,f1,roc_auc,pr_auc,sec,complexity,params
+LogisticRegression,Baseline,0.8466,0.1618,0.8415,0.2713,0.9233,0.4586,0.71,Linear (11 weights),default
+LogisticRegression,Tuned,0.9616,0.4459,0.5092,0.4738,0.9099,0.4951,8.2,Linear C=0.1,"{'clf__class_weight': {0: 1, 1: 5}, 'clf__C': 0.1}"
+RandomForest,Baseline,0.991,0.9797,0.749,0.8477,0.9694,0.8836,10.26,100 trees (default),default
+RandomForest,Tuned,0.992,0.9229,0.8339,0.8756,0.9818,0.8995,406.38,"250 trees, depth=6","{'clf__n_estimators': 250, 'clf__min_samples_split': 2, 'clf__min_samples_leaf': 2, 'clf__max_depth': 6, 'clf__class_weight': {0: 1, 1: 8}}"
+XGBoost,Baseline,0.9884,0.8375,0.8153,0.8259,0.9733,0.8728,1.88,100 boosted trees (default),default
+XGBoost,Tuned,0.991,0.9104,0.8154,0.86,0.9789,0.8768,66.51,"250 boosted trees, depth=8, lr=0.05","{'clf__subsample': 0.9, 'clf__scale_pos_weight': 5.0, 'clf__n_estimators': 250, 'clf__min_child_weight': 1, 'clf__max_depth': 8, 'clf__learning_rate': 0.05, 'clf__colsample_bytree': 0.7}"
